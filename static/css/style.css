@@ -1,0 +1,263 @@
+/* ---------- RESET ---------- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+/* ---------- BODY ---------- */
+body {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #102331, #1e3d4a, #274c60);
+  padding: 20px;
+}
+
+/* ---------- CONTAINER ---------- */
+.container {
+  width: 1050px;
+  max-width: 100%;
+  min-height: 650px;
+  background: #ffffff;
+  display: flex;
+  border-radius: 18px;
+  overflow: hidden;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+}
+
+/* ---------- LEFT PANEL ---------- */
+.left {
+  width: 42%;
+  background: linear-gradient(180deg, #1a5fd0, #0e49a3);
+  color: #ffffff;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 50px;
+  text-align: center;
+}
+
+/* ---------- LOGO CONTAINER & IMAGE ---------- */
+.logo-container {
+  margin-bottom: 25px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+}
+
+.logo-container img,
+.logo {
+  max-width: 220px !important;
+  width: auto !important;
+  height: auto !important;
+  max-height: 120px !important;
+  object-fit: contain;
+  display: block;
+  background: transparent !important;
+  padding: 0 !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+
+  /* Magic fix to hide white backgrounds baked into images: */
+  mix-blend-mode: multiply;
+  filter: contrast(120%); /* Sharpen the logo text on dark background */
+}
+
+/* ---------- COMPANY TEXT ---------- */
+.left h1 {
+  font-size: 32px;
+  line-height: 45px;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.left h3 {
+  font-size: 22px;
+  font-weight: 300;
+  letter-spacing: 2px;
+}
+
+/* ---------- DIVIDER ---------- */
+.divider {
+  width: 80px;
+  height: 3px;
+  background: #ffffff;
+  margin: 25px auto;
+  border-radius: 3px;
+}
+
+/* ---------- TAGLINE ---------- */
+.tagline {
+  font-size: 18px;
+  font-weight: 500;
+  margin-bottom: 25px;
+}
+
+/* ---------- DESCRIPTION ---------- */
+.company-text {
+  line-height: 30px;
+  font-size: 16px;
+  opacity: 0.95;
+}
+
+/* ---------- RIGHT PANEL ---------- */
+.right {
+  width: 58%;
+  padding: 70px 60px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.right h2 {
+  color: #1565c0;
+  font-size: 40px;
+  margin-bottom: 10px;
+  text-align: center;
+}
+
+.subtitle {
+  text-align: center;
+  margin-bottom: 35px;
+  color: #666666;
+}
+
+/* ---------- FORM ---------- */
+form {
+  width: 100%;
+}
+
+form label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: 600;
+  color: #444444;
+}
+
+input {
+  width: 100%;
+  padding: 14px;
+  margin-bottom: 20px;
+  border: 1px solid #d8d8d8;
+  border-radius: 8px;
+  font-size: 15px;
+  transition: all 0.3s ease;
+}
+
+input:focus {
+  outline: none;
+  border-color: #1565c0;
+  box-shadow: 0 0 10px rgba(21, 101, 192, 0.15);
+}
+
+/* ---------- OPTIONS ---------- */
+.options {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 25px;
+  font-size: 14px;
+}
+
+.remember {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.remember input {
+  width: auto;
+  margin: 0;
+}
+
+.options a {
+  text-decoration: none;
+  color: #1565c0;
+  font-weight: 600;
+}
+
+.options a:hover {
+  text-decoration: underline;
+}
+
+/* ---------- BUTTON ---------- */
+button {
+  width: 100%;
+  padding: 15px;
+  border: none;
+  border-radius: 8px;
+  background: #1565c0;
+  color: #ffffff;
+  font-size: 18px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+button:hover {
+  background: #0d47a1;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 18px rgba(21, 101, 192, 0.35);
+}
+
+/* ---------- SIGNUP ---------- */
+.signup {
+  margin-top: 30px;
+  text-align: center;
+  font-size: 15px;
+}
+
+.signup a {
+  text-decoration: none;
+  font-weight: 600;
+  color: #1565c0;
+}
+
+.signup a:hover {
+  text-decoration: underline;
+}
+
+/* ---------- FOOTER ---------- */
+.footer {
+  margin-top: 15px;
+  text-align: center;
+  font-size: 13px;
+  color: #888888;
+  line-height: 24px;
+}
+
+/* ---------- RESPONSIVE ---------- */
+@media (max-width: 900px) {
+  .container {
+    width: 100%;
+    height: auto;
+    flex-direction: column;
+  }
+
+  .left,
+  .right {
+    width: 100%;
+  }
+
+  .left {
+    padding: 40px 20px;
+  }
+
+  .right {
+    padding: 40px 25px;
+  }
+
+  .left h1 {
+    font-size: 28px;
+    line-height: 38px;
+  }
+
+  .right h2 {
+    font-size: 32px;
+  }
+}

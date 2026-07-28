@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ray Business Technologies | Employee Registration</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+
+<div class="container" style="height: auto; max-width: 600px; padding: 40px; margin: 40px auto; flex-direction: column;">
+    
+    <div style="text-align: center; margin-bottom: 30px;">
+        <h2 style="color: #1565C0; font-size: 32px;">Create Employee Account</h2>
+        <p style="color: #777; margin-top: 5px;">Register your profile on the corporate network</p>
+    </div>
+
+    <form action="/signup" method="POST">
+        
+        <label style="display:block; margin-bottom:5px; font-weight:bold; color:#333;">Employee ID</label>
+        <input type="text" name="employee_id" placeholder="e.g., RBT-1024" required 
+               style="width:100%; padding:12px; margin-bottom:15px; border:1px solid #ccc; border-radius:8px; font-size:15px; outline:none;">
+
+        <label style="display:block; margin-bottom:5px; font-weight:bold; color:#333;">Full Name</label>
+        <input type="text" name="name" placeholder="John Doe" required 
+               style="width:100%; padding:12px; margin-bottom:15px; border:1px solid #ccc; border-radius:8px; font-size:15px; outline:none;">
+
+        <label style="display:block; margin-bottom:5px; font-weight:bold; color:#333;">Company Email</label>
+        <input type="email" name="email" placeholder="john.doe@raybiztech.com" required 
+               style="width:100%; padding:12px; margin-bottom:15px; border:1px solid #ccc; border-radius:8px; font-size:15px; outline:none;">
+
+        <label style="display:block; margin-bottom:5px; font-weight:bold; color:#333;">Department</label>
+        <select name="department" required 
+                style="width:100%; padding:12px; margin-bottom:15px; border:1px solid #ccc; border-radius:8px; font-size:15px; outline:none; background:white;">
+            <option value="" disabled selected>Select Department</option>
+            <option value="Development">Software Development</option>
+            <option value="QA Testing">QA & Testing</option>
+            <option value="Design">UI/UX Design</option>
+            <option value="HR">Human Resources</option>
+            <option value="Management">Project Management</option>
+        </select>
+
+        <label style="display:block; margin-bottom:5px; font-weight:bold; color:#333;">Designation</label>
+        <input type="text" name="designation" placeholder="e.g., Software Engineer" required 
+               style="width:100%; padding:12px; margin-bottom:15px; border:1px solid #ccc; border-radius:8px; font-size:15px; outline:none;">
+
+        <label style="display:block; margin-bottom:5px; font-weight:bold; color:#333;">Phone Number</label>
+        <input type="tel" name="phone" placeholder="9876543210" required 
+               style="width:100%; padding:12px; margin-bottom:15px; border:1px solid #ccc; border-radius:8px; font-size:15px; outline:none;">
+
+        <label style="display:block; margin-bottom:5px; font-weight:bold; color:#333;">Password</label>
+        <input type="password" name="password" placeholder="Create Password" required 
+               style="width:100%; padding:12px; margin-bottom:15px; border:1px solid #ccc; border-radius:8px; font-size:15px; outline:none;">
+
+        <button type="submit" style="width:100%; padding:14px; background:#1565C0; color:white; border:none; border-radius:8px; font-size:16px; font-weight:bold; cursor:pointer; margin-top:10px;">
+            Register Account
+        </button>
+    </form>
+
+    <p style="margin-top: 20px; text-align: center; font-size: 15px;">
+        Already registered? <a href="/" style="color: #1565C0; text-decoration: none; font-weight: bold;">Sign In</a>
+    </p>
+
+</div>
+
+</body>
+</html>
